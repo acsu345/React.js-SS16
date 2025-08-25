@@ -1,0 +1,41 @@
+.theme-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 40px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  width: 300px;
+  margin: 20px auto;
+}
+
+.theme-container.light {
+  background-color: #fff;
+  color: #000;
+}
+
+.theme-container.dark {
+  background-color: #222;
+  color: #fff;
+}
+
+.theme-text {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.theme-button {
+  background-color: #1877f2;
+  color: white;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.theme-button:hover {
+  background-color: #0f5dc0;
+}
